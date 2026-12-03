@@ -1,33 +1,58 @@
-# Joshua W. Rogers — Digital Resume
 
-A mobile-friendly professional résumé website designed to give recruiters quick access to my experience, technical background, and professional profiles.
+# Hi, I'm Joshua Rogers 👋
 
-## Live Website
+I'm a U.S. Air Force veteran with over 15 years of combined experience in military technical operations and healthcare, complemented by a B.S. in Computer Information Systems from Austin Peay State University.
 
-[View the live résumé website](https://joshrog22.github.io)
+My professional background includes technical troubleshooting, team leadership, maintenance information systems, asset management, security administration, quality assurance, and operational process improvement.
 
-## Project Purpose
+Throughout my military and healthcare careers, I've worked with mission-critical equipment and information systems where reliability, accuracy, and accountability are essential.
 
-I created this site to provide recruiters with a simple digital résumé experience during career fairs and networking events. A QR code directs visitors to the site, where they can view or download my résumé and access my LinkedIn and GitHub profiles.
+I enjoy identifying the root cause of complex problems, improving operational processes, and applying technology to real-world challenges. My technical portfolio builds upon my professional experience through hands-on projects in application development, database management, cloud computing, cybersecurity, and systems analysis.
 
-## Features
+## 🛠️ Technologies & Skills
 
-- Responsive design for desktop and mobile devices
-- Viewable and downloadable résumé
-- Direct links to LinkedIn and GitHub
-- QR-code-friendly web address
-- Accessible, lightweight static design
+* **Web Development:** HTML, CSS, JavaScript, Bootstrap, Vue.js
+* **Backend & Databases:** PHP, SQL, MySQL, MariaDB, PDO, Microsoft SQL Server, Azure SQL
+* **Programming:** Java, Python, Kotlin
+* **Mobile Development:** Android, Jetpack Compose
+* **Cloud & Infrastructure:** AWS EC2, Amazon S3, Nginx, Docker, Linux
+* **Cybersecurity:** Nmap, Wireshark, John the Ripper
+* **Development Tools:** Git, GitHub, Visual Studio Code, XAMPP, phpMyAdmin
+* **Professional Information Systems:** IMDS/CAMS, G081, JPAS, Epic, MEDITECH
+* **Systems & Analysis:** Systems Analysis, Requirements Analysis, Analytical Problem Solving, Software Testing, Quality Assurance, Business Process Improvement
+* **Technical Operations:** Asset Management, Inventory Management, Security Administration, Workforce Planning, Technical Training
 
-## Technologies Used
+## 💻 Featured Project Areas
 
-- HTML5
-- CSS3
-- Responsive web design
-- GitHub Pages
+* **Application Development:** Database-driven web applications, MVC architecture, application testing, and technical troubleshooting.
+* **Database Management:** Relational database design, SQL queries, data validation, database connectivity, and permissions management.
+* **Cloud Computing:** AWS EC2 deployments, Amazon S3 static website hosting, Ubuntu environments, and Nginx web server configuration.
+* **Cybersecurity:** Linux-based security labs, network analysis, password security, and information security fundamentals.
+* **Mobile Development:** Android applications developed using Kotlin and Jetpack Compose.
 
-## Professional Focus
+## 🎯 Professional Interests
 
-- Information Systems
-- Technical Support
-- Software Implementation
-- Systems and Data
+I'm pursuing opportunities that combine my professional experience and technical capabilities in:
+
+* Business & Systems Analysis
+* Software Implementation
+* Technical Operations
+* Software Testing & Quality Assurance
+* Healthcare IT & Clinical Informatics
+* Information Security & Compliance
+* Cloud & Infrastructure Operations
+* Defense & Public Safety Technology
+
+## 📍 Location & Availability
+
+Based in Clarksville, Tennessee, and open to remote opportunities and relocation to Northwest Florida.
+
+## 📄 Professional Résumé & Portfolio
+
+Visit my professional website to learn more about my background, explore my technical projects, and download my current résumé.
+
+* [Professional Website](https://joshrog22.github.io/)
+
+## 🔗 Connect With Me
+
+* [LinkedIn](https://www.linkedin.com/in/josh-rogers-7560b3140)
